@@ -51,6 +51,16 @@ What this means:
 - **The final is a tournament, not a round-robin.** Winners play 54 matches. Early
   losers play ~3 matches and are out (our entries: 1W/2L in 3 matches). There is no
   second chance inside a day — the first pairwise losses end your run.
+- **Build and submit the day AFTER the news day — never mid-day.** All 7 winners
+  were received on the day after their news day (17 Nov winner: 18 Nov 23:12 UTC;
+  18 Nov: 19 Nov 07:13 UTC; 19 Nov: 20 Nov 23:08 UTC; 20 Nov: 21 Nov 02:19 UTC;
+  21 Nov: 22 Nov 02:08 UTC; 22 Nov: 23 Nov 07:33 UTC; 23 Nov: 24 Nov 23:49 UTC),
+  i.e. after the full UTC day had ended and before entries close at 00:00 UTC
+  the next day. Their timelines run to ~22:52 UTC. Our 21 Nov entry was submitted
+  at 12:32 UTC on the news day itself — before most of the day's news existed —
+  so the page physically could not cover the day. **Schedule the build for the
+  morning after the news day, with the whole day's reporting available, and
+  submit before the 00:00 UTC close.**
 - **Dev scores lie.** The dev phase judges against 4 weak anchors
   (`4-strong`, `3-mid`, `2-plain`, `1-weak`). Winners score 98.6–98.9% in dev;
   our losing entries scored 94.4–95.8% in dev and still collapsed to 34–44% in the
@@ -191,12 +201,14 @@ title is still worth using because it states the page's own claims in one line.
 
 ## Daily workflow
 
-1. **Research the day's news first.** Search the day's world news (news search,
-   wire homepages). Build a list of 35–50 stories that happened or were first
-   reported **that UTC day**, each with: date/time (UTC), region, field, 1-line
-   fact with a number, and 1–2 real outlets. Also list the big **stale** stories
-   to exclude (yesterday's leads) and the big **not-yet** stories (due tomorrow),
-   for DATE CHECK.
+1. **Research the day's news first — on the morning AFTER the news day.**
+   Search the day's world news (news search, wire homepages). Build a list of
+   35–50 stories that happened or were first reported **that UTC day**, each with:
+   date/time (UTC), region, field, 1-line fact with a number, and 1–2 real
+   outlets. Also list the big **stale** stories to exclude (yesterday's leads)
+   and the big **not-yet** stories (due tomorrow), for DATE CHECK. Never build
+   mid-day on the news day itself: the day's later stories do not exist yet and
+   the page will show it (see "Build and submit the day after" above).
 2. **Pick the 3 leads** (biggest stories, different regions), **10 mids**
    (next tier, mixed fields), and fill the briefs to the target count.
 3. **Render the front page** from the template in this skill — masthead, strips,
