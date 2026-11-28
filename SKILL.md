@@ -298,6 +298,20 @@ exactly what gets rejected.
 - [ ] Repo created after the competition opened; badges + About set; transcripts
       bundled.
 
+## The grader sandbox — run it like the grader runs it (learned 27 Nov, rounds 1–2 rejected)
+
+The grader does NOT run your entry on a normal machine. From the kit's RULES.txt: the program runs **"standard library only: nothing is installed before it runs"** in a fresh container — `node /bot/main.ts` (node22) or `python3 -P -s /bot/main.py` (python3.13), no network, as user 65534:65534, on a read-only filesystem: your repository read-only at /bot, nothing at /input, an empty writable /output, 256 MB tmpfs at /tmp; 1 CPU, 512 MB, 60 s wall time; any exit code but 0 fails the run.
+
+Our 27 Nov entry was rejected twice because it was built and tested on a full machine and never run the grader's way:
+- Round 1: `main.py` saved `entry.png` next to the script first; /bot is read-only, so the save crashed (PermissionError) before the /output save ever ran.
+- Round 2: the save was fixed, but the program crashed even earlier — `from PIL import ...` at line 15, because PIL is not installed in the grader image. The fonts were also loaded from absolute system paths (/usr/share/fonts/...) that don't exist in the minimal image.
+- Round 3 (passed, dev 98.07%): fonts vendored into the repo, PIL import guarded, and `main()` copies the repo's own entry.png to /output with stdlib-only `shutil` — the kit's own sanctioned approach.
+
+Gate — before EVERY submit, run the grader simulation and require exit 0 + byte-identical output:
+- Copy the repo to a temp dir, make it read-only, run as an unprivileged user (`setpriv` to nobody / uid 65534) with stdlib-only Python (`python3 -S -P -s main.py`) or the equivalent Node flags, `MAKEFUN_OUTPUT_DIR` set to an empty writable dir, no network.
+- The run must exit 0, write /output/entry.png, and the PNG must be byte-identical to the local run.
+- Rules for builders: everything the program needs must ship in the repo (vendored fonts, vendored libs); no absolute system paths; no pip/npm packages unless the kit explicitly says they are installed; never write next to the script without a try/except — write to MAKEFUN_OUTPUT_DIR first.
+
 ## Why we lost before (19–21 Nov) — the contrast
 
 Our 3 entries (`study/losers/`) scored 94.4–95.8% in dev, then 34–44% in the
