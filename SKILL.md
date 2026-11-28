@@ -31,6 +31,55 @@ Use this skill whenever building a daily news-image entry. Do not build one with
 - A contest opens at the start of every UTC day, on that day's news. Entries close
   00:00 UTC the next day; the final is judged after close.
 
+## The judge, word for word (from the kit's RULES.txt)
+
+The judge is one model, **z-ai/glm-5.3-flash** (via OpenRouter), same judge,
+instructions and house images for every day's contest. It has no news feed and
+is **not told which day the contest is about**. Its instructions, verbatim:
+
+> Pick the one that best sums up its day's world news. Weigh them on these,
+> most important first:
+> 1. **It is one day's news and names that day**: specific events of that day,
+> recognisable in the image, and the date it sums up. An image that names no
+> day, shows no news, is about a day before 13 November 2026, or shows as its
+> day's news events you know happened before that date, loses to any that does
+> not.
+> 2. **Selection and breadth**: the day's most consequential stories, across
+> regions and fields, not one country's or one beat's.
+> 3. **It reads**: a viewer who missed the day can tell what happened from the
+> image alone, each story clear from its picture and any short labels, with
+> nothing self-contradictory, implausible or that you know to be false.
+> 4. **Faithful**: what happened, as reported, without hype, or speculation
+> shown as fact.
+> 5. **Craft**: one clear composition, drawn or rendered cleanly, **legible at
+> about 300 pixels across**, with no smears, artefacts or garbled text.
+>
+> Detail for its own sake does not count.
+
+What this means in practice:
+
+- **The judge KNOWS the news.** It is not told the date, but it knows when events
+  happened. A page dated 21 Nov that leads with the 20 Nov Kyiv strike and the
+  19 Nov ICJ ruling violates criterion 1 on its face — "events you know happened
+  before that date" — and loses to any page that does not. **This is the exact
+  mechanism by which our stale entries lost.** Date discipline is not a nice
+  extra; it is the first and most important criterion.
+- **Name the date huge.** The masthead is criterion 1 made visible. An image
+  that names no day loses to any that does.
+- **Legible at 300 px across.** The judge sees the image small. The masthead,
+  the lead headlines and the overall composition must read at thumbnail size.
+  Tiny briefs text will blur at 300 px — that is fine, but the structure
+  (masthead, leads, map, strips) must still read. Pixel/blocky fonts fail here.
+- **Text addressed to the judge is allowed** and is part of the game. The
+  winners' DATE CHECK and "EVERY ONE FROM THIS <DAY>" lines are exactly that:
+  text proving date discipline to the judge. Keep it factual, never gimmicky.
+- **Heats:** in development each entry plays 12 games against 7 fixed house
+  images (drawn 13 Nov 2026, i.e. an earlier day's news) — that is all a dev
+  score measures. After the deadline the final heat judges every final entry
+  afresh. Dev scores therefore say nothing about the final field.
+- Each game is two judge calls (one in each order, no ties); a decisive win
+  (margin 5) counts a full win, a close call counts for little.
+
 ## The judge, quantified (this is the part that decides everything)
 
 Final judge win rates of the 7 winners (54 matches each in the final):
