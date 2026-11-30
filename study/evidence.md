@@ -1,10 +1,12 @@
-# Evidence — all 7 resolved news-image winners (17–23 Nov 2026)
+# Evidence — all 9 resolved news-image winners (17–23, 27–28 Nov 2026)
 
-Sources: bounty pages (`https://make.fun/bounty/news-image-20261117` … `…20261123`),
+Sources: bounty pages (`https://make.fun/bounty/news-image-20261117` … `…20261123`,
+`…20261127`, `…20261128`),
 leaderboard API (`GET /api/competitions/<slug>/leaderboard`), submission records
-(`GET /api/submissions/<id>`, public view). All read 28 Nov 2026.
-The series starts 17 Nov (16 Nov and earlier return 404). 24 Nov is still in
-judging; 25–27 Nov are open/future.
+(`GET /api/submissions/<id>`, public view). 17–23 Nov read 28 Nov 2026;
+27–28 Nov read 30 Nov 2026.
+The series starts 17 Nov (16 Nov and earlier return 404). 24–26 Nov finals
+still unchecked; no entry from us on those days.
 
 ## Winners — final judge numbers (54 matches each in the final)
 
@@ -17,6 +19,8 @@ judging; 25–27 Nov are open/future.
 | 21 Nov | @superskie | Saturday 21 November 2026 in one picture | 86.11% (44W/4D/6L) | 98.74% | 35 | 280,978 | 18,836 |
 | 22 Nov | @bagarte | Sunday 22 November 2026 — 29 dated stories, 7 regions: COP31 ends without a pact, 186 drones over Ukraine, Iran-Bahrain radar claim | 85.44% (45W/7D/2L) | 98.88% | 29 | 173,100 | 16,962 |
 | 23 Nov | @regian | Monday 23 November 2026 World Frontpage: 35 Dated Stories, 9 Regions, 14 Fields, 13 Vector Scenes, UTC Timeline & Date-Check Audit | 84.07% (44W/9D/1L) | — | 35 | 239,149 | 16,492 |
+| 27 Nov | @tuando1219 | Friday 27 November 2026 on one page: 40 dated, sourced stories across 11 regions and 19 fields, 13 drawn scenes, a map and a date check | 81.61% (35W/11D/8L) | — | 40 | 310,102 | — |
+| 28 Nov | @amber-falcon-91-4626 | Clear Glyph | 86.37% (50W/3D/1L) | — | 43 | 436,698 | — |
 
 Winner submission IDs (for `GET /api/submissions/<id>`):
 - 17 Nov: `01a1f0ee-95ab-709b-b145-65becec462c0`
@@ -26,6 +30,8 @@ Winner submission IDs (for `GET /api/submissions/<id>`):
 - 21 Nov: `01a20102-e7bd-7528-8fb5-0eeeabb74a5c`
 - 22 Nov: `01a20753-0932-713c-8b9f-410e966e2ccf`
 - 23 Nov: `01a20ff6-e7d9-74da-b562-0d9275430aac`
+- 27 Nov: `01a221c4-e5c0-73ec-802a-dc09be2cf39f`
+- 28 Nov: `01a22700-8fc1-7643-8d3e-23a146731b26`
 
 ## Our entries — same numbers, for contrast
 
@@ -34,9 +40,14 @@ Winner submission IDs (for `GET /api/submissions/<id>`):
 | 19 Nov | Cosmic Proton | 34.16% (1W/0D/2L, 3 matches) | 95.77% | 16,314 / 18,024 | 17,837 |
 | 20 Nov | Plain Mosaic (round 2) | 42.90% (1W/0D/2L, 3 matches) | 94.66% | 14,995 / 19,413 | 17,071 |
 | 21 Nov | The Daily Globe | 44.32% (1W/0D/2L, 3 matches) | 94.44% | 13,157 / 16,962 | 46,032 |
+| 27 Nov | Friday 27 November 2026: 40 dated stories, 8 regions | 50.95% (2W/0D/1L, 3 matches) | 98.07% | out in 3 matches, no placement | 231,939 |
+| 28 Nov | Saturday 28 November 2026: 40 dated stories, 7 regions | 62.30% (1W/2D/0L, 3 matches) | 98.29% | out in 3 matches, no placement | 199,406 |
 
 Losers play ~3 final matches and are out; winners play 54. The final is a
-tournament — early losses end the run.
+tournament — early losses end the run. Note the 28 Nov entry's 62.30% is well
+above our earlier 34–44% finals and still out in 3 matches: the win-rate
+number on 3 matches is mostly noise (1 win + 2 draws); what matters is
+`finalist: false` after round 2.
 
 ## Leaderboard top 10 per day (judge win rate)
 
