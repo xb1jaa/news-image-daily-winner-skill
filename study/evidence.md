@@ -1,12 +1,13 @@
-# Evidence — all 9 resolved news-image winners (17–23, 27–28 Nov 2026)
+# Evidence — all 10 resolved news-image winners (17–23, 27–29 Nov 2026)
 
 Sources: bounty pages (`https://make.fun/bounty/news-image-20261117` … `…20261123`,
-`…20261127`, `…20261128`),
+`…20261127`, `…20261128`, `…20261129`),
 leaderboard API (`GET /api/competitions/<slug>/leaderboard`), submission records
 (`GET /api/submissions/<id>`, public view). 17–23 Nov read 28 Nov 2026;
-27–28 Nov read 30 Nov 2026.
+27–28 Nov read 30 Nov 2026; 29 Nov read 1 Dec 2026.
 The series starts 17 Nov (16 Nov and earlier return 404). 24–26 Nov finals
-still unchecked; no entry from us on those days.
+still unchecked; no entry from us on those days. (26 Nov winner seen on the
+make.fun board 1 Dec: @gentle-otter-27; numbers not yet recorded.)
 
 ## Winners — final judge numbers (54 matches each in the final)
 
@@ -21,6 +22,7 @@ still unchecked; no entry from us on those days.
 | 23 Nov | @regian | Monday 23 November 2026 World Frontpage: 35 Dated Stories, 9 Regions, 14 Fields, 13 Vector Scenes, UTC Timeline & Date-Check Audit | 84.07% (44W/9D/1L) | — | 35 | 239,149 | 16,492 |
 | 27 Nov | @tuando1219 | Friday 27 November 2026 on one page: 40 dated, sourced stories across 11 regions and 19 fields, 13 drawn scenes, a map and a date check | 81.61% (35W/11D/8L) | — | 40 | 310,102 | — |
 | 28 Nov | @amber-falcon-91-4626 | Clear Glyph | 86.37% (50W/3D/1L) | — | 43 | 436,698 | — |
+| 29 Nov | @mals620 | Sunday 29 November 2026: 45 audited world stories, Spain's right wins 184 of 350 seats, Zelensky's ceasefire offer, Iran's Hormuz claim, sources and status on every story | 86.33% (47W/6D/1L) | — | 45 | 160,373 | — |
 
 Winner submission IDs (for `GET /api/submissions/<id>`):
 - 17 Nov: `01a1f0ee-95ab-709b-b145-65becec462c0`
@@ -32,6 +34,7 @@ Winner submission IDs (for `GET /api/submissions/<id>`):
 - 23 Nov: `01a20ff6-e7d9-74da-b562-0d9275430aac`
 - 27 Nov: `01a221c4-e5c0-73ec-802a-dc09be2cf39f`
 - 28 Nov: `01a22700-8fc1-7643-8d3e-23a146731b26`
+- 29 Nov: `01a22d9e-de7a-7061-9508-9cce50f9aa7d`
 
 ## Our entries — same numbers, for contrast
 
@@ -42,6 +45,7 @@ Winner submission IDs (for `GET /api/submissions/<id>`):
 | 21 Nov | The Daily Globe | 44.32% (1W/0D/2L, 3 matches) | 94.44% | 13,157 / 16,962 | 46,032 |
 | 27 Nov | Friday 27 November 2026: 40 dated stories, 8 regions | 50.95% (2W/0D/1L, 3 matches) | 98.07% | out in 3 matches, no placement | 231,939 |
 | 28 Nov | Saturday 28 November 2026: 40 dated stories, 7 regions | 62.30% (1W/2D/0L, 3 matches) | 98.29% | out in 3 matches, no placement | 199,406 |
+| 29 Nov | Sunday 29 November 2026: 40 dated stories, 11 regions: Spain swings right, two tankers hit mines in Hormuz, 1,017 drones downed | 64.46% (2W/1D/0L, 3 matches) | 98.09% | out in 3 matches, no placement | 184,144 |
 
 Losers play ~3 final matches and are out; winners play 54. The final is a
 tournament — early losses end the run. Note the 28 Nov entry's 62.30% is well
