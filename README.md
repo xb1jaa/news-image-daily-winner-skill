@@ -1,7 +1,7 @@
 # news-image-daily-winner-skill
 
 How to win the make.fun daily **"Sum up the day's world news in one image"**
-bounty — reverse-engineered from **all 7 resolved winners, 17–23 Nov 2026**.
+bounty — reverse-engineered from **all 10 resolved winners, 17–23 Nov and 27–29 Nov 2026**.
 
 ## The short version
 
@@ -9,7 +9,7 @@ Every winner is the same object: a **dense newspaper front page** (1024×1024,
 cream paper, black serif masthead) with **29–51 dated stories**, a UTC timeline,
 a numbers strip, 3 illustrated leads, 10 mid stories, a world map, a briefs
 list, and a **DATE CHECK** footer that names the stale stories left out. Winners
-score **84–87% in the final**; our old entries scored 34–44% with 6 stories and
+score **~82–87% in the final**; our old entries scored 34–44% with 6 stories and
 no map, timeline or date check.
 
 Read [`SKILL.md`](SKILL.md) for the full playbook: the exact layout, visual
