@@ -4,7 +4,7 @@
 
 A playbook for the make.fun daily bounty **"Sum up <date>'s world news in one image"**
 (slug pattern `news-image-YYYYMMDD`, $100, 50 paid places, new contest every UTC day).
-It was reverse-engineered from **all 9 resolved winners, 17–23 Nov and 27–28 Nov 2026** — their bounty
+It was reverse-engineered from **all 10 resolved winners, 17–23 Nov and 27–29 Nov 2026** — their bounty
 pages, their final judge scores, and their actual winning images, which are in
 `study/winners/`. It also records exactly why our own 5 entries lost
 (`study/losers/`). Follow it and the entry looks, reads and scores like a winner's.
@@ -82,7 +82,7 @@ What this means in practice:
 
 ## The judge, quantified (this is the part that decides everything)
 
-Final judge win rates of the 9 winners (54 matches each in the final):
+Final judge win rates of the 10 winners (54 matches each in the final):
 
 | Day | Winner | Final win rate | Dev win rate | Stories | PNG bytes |
 |-----|--------|----------------|--------------|---------|-----------|
@@ -95,13 +95,18 @@ Final judge win rates of the 9 winners (54 matches each in the final):
 | 23 Nov | @regian | **84.07%** (44W/9D/1L) | — | 35 | 239,149 |
 | 27 Nov | @tuando1219 | **81.61%** (35W/11D/8L) | — | 40 | 310,102 |
 | 28 Nov | @amber-falcon-91-4626 | **86.37%** (50W/3D/1L) | — | 43 | 436,698 |
+| 29 Nov | @mals620 | **86.33%** (47W/6D/1L) | — | 45 | 160,373 |
 
 What this means:
 
 - **To win you need ~82–87% in the final.** Eight winners sit in the 84–87%
   band; the 27 Nov winner broke it downwards at **81.61%** (35W/11D/8L) —
   breadth (40 stories, 11 regions, 19 fields, 13 drawn scenes) carried it
-  despite judge notes calling out garbled ticker text. A win rate in the low
+  despite judge notes calling out garbled ticker text. The 29 Nov winner
+  @mals620 sits in the band at **86.33%** (47W/6D/1L) with 45 stories across
+  10 regions plus space, sport and science, and a 160,373-byte image — the
+  smallest winning PNG so far, so density is about story count and legibility,
+  not file size alone. A win rate in the low
   80s can still take 1st when the field is weaker that day.
 - **The 28 Nov winner's title was a bare two words — "Clear Glyph"** — and it
   still won at 86.37% with 50 wins and 1 loss, the strongest final record of
@@ -111,11 +116,11 @@ What this means:
 - **The final is a tournament, not a round-robin.** Winners play 54 matches. Early
   losers play ~3 matches and are out (our entries: 1W/2L in 3 matches). There is no
   second chance inside a day — the first pairwise losses end your run.
-- **Build and submit the day AFTER the news day — never mid-day.** All 9 winners
+- **Build and submit the day AFTER the news day — never mid-day.** All 10 winners
   were received on the day after their news day (17 Nov winner: 18 Nov 23:12 UTC;
   18 Nov: 19 Nov 07:13 UTC; 19 Nov: 20 Nov 23:08 UTC; 20 Nov: 21 Nov 02:19 UTC;
   21 Nov: 22 Nov 02:08 UTC; 22 Nov: 23 Nov 07:33 UTC; 23 Nov: 24 Nov 23:49 UTC;
-  27 Nov: 28 Nov 10:48 UTC; 28 Nov: 29 Nov 11:11 UTC),
+  27 Nov: 28 Nov 10:48 UTC; 28 Nov: 29 Nov 11:11 UTC; 29 Nov: 30 Nov 18:01 UTC),
   i.e. after the full UTC day had ended and before entries close at 00:00 UTC
   the next day. Their timelines run to ~22:52 UTC. Our 21 Nov entry was submitted
   at 12:32 UTC on the news day itself — before most of the day's news existed —
@@ -134,7 +139,7 @@ What this means:
 
 ## The winning formula — the front page
 
-Every one of the 9 winners is the same object: a **dense newspaper front page**,
+Every one of the 10 winners is the same object: a **dense newspaper front page**,
 1024×1024, cream paper, black serif masthead. @superskie won 3 days in a row with
 the same template; @icantcodefyi won 17 Nov and was 2nd on 18 Nov. **Build ONE
 great front-page template and feed it fresh news daily.** Do not redesign each day.
@@ -191,6 +196,18 @@ great front-page template and feed it fresh news daily.** Do not redesign each d
    (09:00 Sunday), Antalya`). Winners prove their date discipline in print.
    The judge cannot check dates against a feed — but it can see that this page
    *audits itself*, and that is what separates winners from the field.
+   **Caution, learned 29 Nov:** keep the excluded list short and
+   unmistakably headed as NOT that day's news. Our 29 Nov DATE CHECK listed
+   the excluded 27/28 Nov stories (Black Friday 27 Nov, MSF Gaza deaths
+   27 Nov, Taliban siege 28 Nov) and the judge read them as if they were in
+   the image — as if we were admitting stale stories. The 29 Nov winner's
+   exclusion box was praised by the judge as a "candid 'not Sunday news'
+   exclusion box", so the device itself works; the failure was in how ours
+   read — long, headline-style lines that the judge took for content.
+   **Use final counts, not election-night snapshots, for every number:**
+   the 29 Nov winner's title says Spain's right won **184** seats — the final
+   count (PP 132 / PSOE 116 / Vox 52) — while our fix used 185, the
+   election-night count (PP 133 / PSOE 115 / Vox 52).
 10. **Footer line.** `Every story here happened or was first reported on <date>.`
     plus `Sources: AP, Reuters, AFP, …` and `Original drawings.` Add a
     **HOW SURE legend**: `CONFIRMED = 2+ outlets · OFFICIAL = on the record ·
@@ -217,7 +234,7 @@ great front-page template and feed it fresh news daily.** Do not redesign each d
 
 ### Content rules
 
-- **29–51 stories, target 35–50.** Winners: 50, 51, 37, 33, 35, 29, 35.
+- **29–51 stories, target 35–50.** Winners: 50, 51, 37, 33, 35, 29, 35, 40, 43, 45.
   Fewer than ~29 stories reads as thin against the field; more than ~51 gets
   unreadable.
 - **6–11 regions, 10–20 fields.** Every winner covers at least 6 regions and 10
@@ -348,12 +365,12 @@ front pages, it lost its first pairwise matches and was out.
 
 ## Evidence
 
-- `study/winners/2026-11-17.webp` … `2026-11-23.webp`, plus `2026-11-27.webp`
-  and `2026-11-28.webp` — the 9 winning images, as judged (1024×1024).
+- `study/winners/2026-11-17.webp` … `2026-11-23.webp`, plus `2026-11-27.webp`,
+  `2026-11-28.webp` and `2026-11-29.webp` — the 10 winning images, as judged (1024×1024).
 - `study/losers/ours-day19.webp`, `ours-day21.webp` — our losing entries.
 - `study/evidence.md` — winner table, judge numbers, leaderboard top-10 titles.
 - Bounty pages: `https://make.fun/bounty/news-image-20261117` … `…20261123`,
-  plus `…20261127` and `…20261128`
+  plus `…20261127`, `…20261128` and `…20261129`
   (each shows "Results in", the winning solution and the paid rewards).
 - Winner submission records: `GET https://make.fun/api/submissions/<id>` (public
   view) — final win rate, matches, artifact bytes, artifact URL.
@@ -364,11 +381,20 @@ front pages, it lost its first pairwise matches and was out.
   table above. If a new winner breaks the formula (different layout, fewer
   stories, no DATE CHECK), update the formula and note the exception — do not
   silently keep a stale rule.
-- Added 30 Nov 2026: 27 Nov winner @tuando1219 (81.61%, 40 stories, 11 regions,
-  19 fields, 13 scenes, 310,102 B) and 28 Nov winner @amber-falcon-91-4626
-  ("Clear Glyph", 86.37%, 50W/1L, 43 stories, 11 regions, 20 fields, 436,698 B).
+- Added 1 Dec 2026: 29 Nov winner @mals620 (86.33%, 47W/6D/1L, 45 stories,
+  10 regions, 160,373 B, title "Sunday 29 November 2026: 45 audited world
+  stories, Spain's right wins 184 of 350 seats, Zelensky's ceasefire offer,
+  Iran's Hormuz claim, sources and status on every story", submitted
+  30 Nov 18:01 UTC). Our 29 Nov entry finished 64.46% (2W/1D/0L, 3 matches,
+  dev 98.09%) — the fifth dev collapse. Judge reasons: our Spain fix used the
+  election-night 185 instead of the final 184, and our DATE CHECK backfired
+  (see the DATE CHECK caution above). The winner's page was praised for
+  breadth (~45 dated stories, 10 regions plus space/sport/science), a clean
+  world map with numbered pins, per-story CONFIRMED/CLAIMED/REPORTED labels
+  with sources and timestamps, and a candid "not Sunday news" exclusion box.
   The 24–26 Nov finals are still unchecked (no entry from us on those days);
-  add them when known.
+  add them when known. Note: 26 Nov was won by @gentle-otter-27 (seen on the
+  make.fun board 1 Dec); its numbers are not yet recorded.
 - **Why our 27/28 Nov entries lost (final judge reasons, read 30 Nov):** both
   were out after 3 final matches. 27 Nov: 50.95% (2W/1L) — the opponent that
   beat us was broader (10 regions / 18 fields vs our 8 / 15), our micro-text
